@@ -1,0 +1,259 @@
+/* ====== GLOBAL ====== */
+:root {
+  --biru-tua: #0a1931;
+  --biru: #185adb;
+  --biru-muda: #00b4d8;
+  --putih: #f9f9f9;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  background: var(--putih);
+  color: var(--biru-tua);
+  line-height: 1.6;
+}
+
+h1, h2, h3 {
+  margin-bottom: .5em;
+}
+
+a {
+  text-decoration: none;
+  color: var(--biru);
+  position: relative;
+  transition: color .3s;
+}
+
+a:hover {
+  color: var(--biru-muda);
+}
+
+section {
+  padding: 60px 10%;
+}
+
+/* ====== PROFILE ====== */
+.profile {
+  background: linear-gradient(-45deg, var(--biru-tua), var(--biru));
+  color: white;
+  text-align: center;
+  padding: 100px 10%;
+  border-bottom-left-radius: 40% 10%;
+  border-bottom-right-radius: 40% 10%;
+}
+
+.profile img {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  border: 4px solid var(--biru-muda);
+  margin-bottom: 20px;
+}
+
+.profile h1 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+
+.profile p {
+  font-size: 1.2rem;
+}
+
+/* ====== (PENDIDIKAN) ====== */
+.pendidikan {
+  position: relative;
+  margin-left: 20px;
+  padding-left: 20px;
+  border-left: 3px solid var(--biru);
+}
+
+.pendidikan div {
+  margin-bottom: 20px;
+  position: relative;
+  transition: transform .3s, box-shadow .3s;
+  padding: 10px;
+  border-radius: 10px;
+}
+
+.pendidikan div::before {
+  content: '';
+  width: 14px;
+  height: 14px;
+  background: var(--biru-muda);
+  border-radius: 50%;
+  position: absolute;
+  left: -30px;
+  top: 5px;
+}
+
+.pendidikan h3 {
+  color: var(--biru);
+}
+
+.pendidikan div:hover {
+  transform: translateX(5px);
+  box-shadow: 0 4px 15px rgba(24,90,219,0.2);
+  background: rgba(24,90,219,0.05);
+}
+
+/* ====== PENGALAMAN ====== */
+.pengalaman {
+  position: relative;
+  margin-left: 20px;
+  padding-left: 20px;
+  border-left: 3px solid var(--biru, #185adb);
+}
+
+.pengalaman div {
+  margin-bottom: 25px;
+  position: relative;
+  transition: transform .3s, box-shadow .3s;
+  padding: 10px;
+  border-radius: 10px;
+}
+
+.pengalaman div::before {
+  content: '';
+  width: 14px;
+  height: 14px;
+  background: var(--biru-muda, #00b4d8);
+  border: 2px solid white;
+  border-radius: 50%;
+  position: absolute;
+  left: -32px;
+  top: 6px;
+  box-shadow: 0 0 5px rgba(0,0,0,0.2);
+}
+
+.pengalaman h3 {
+  color: var(--biru, #185adb);
+  font-size: 1.2rem;
+  margin-bottom: 5px;
+}
+
+.pengalaman p {
+  margin: 0;
+  color: #444;
+}
+
+.pengalaman div:hover {
+  transform: translateX(5px);
+  box-shadow: 0 4px 15px rgba(24,90,219,0.2);
+  background: rgba(24,90,219,0.05);
+}
+
+/* ====== SKILLS ====== */
+.skills .bar {
+  background: #eee;
+  border-radius: 20px;
+  overflow: hidden;
+  margin: 10px 0;
+  transition: box-shadow .3s;
+}
+
+.skills .bar span {
+  display: block;
+  padding: 8px;
+  background: linear-gradient(90deg, var(--biru), var(--biru-muda));
+  color: white;
+  font-weight: bold;
+  text-align: right;
+  animation: grow 2s ease;
+}
+
+@keyframes grow {
+  from { width: 0; }
+}
+
+.skills .bar:hover {
+  box-shadow: 0 0 12px rgba(0,180,216,0.4);
+}
+
+/* ====== PORTOFOLIO ====== */
+.portfolio {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.portfolio .item {
+  background: rgba(255,255,255,0.1);
+  border-radius: 15px;
+  overflow: hidden;
+  padding-left: 10px;
+  padding: 10px;
+  box-shadow: 0 8px 15px rgba(0,0,0,0.1);
+  backdrop-filter: blur(8px);
+  transition: transform .3s, box-shadow .3s;
+}
+
+.portfolio .item:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 20px rgba(24,90,219,0.25);
+}
+
+.portfolio img {
+  width: 100%;
+}
+
+/* ====== KONTAK ====== */
+.contact ul {
+  list-style: none;
+}
+
+.contact li {
+  margin: 8px 0;
+}
+
+/* ====== FOOTER ====== */
+footer {
+  background: var(--biru-tua);
+  color: white;
+  text-align: center;
+  padding: 40px 20px 10px;
+  position: relative;
+}
+
+footer p {
+  transition: color .3s;
+}
+
+footer p:hover {
+  color: var(--biru-muda);
+}
+
+/* ====== RESPONSIVE ====== */
+@media(max-width:768px) {
+  .profile h1 {
+    font-size: 2rem;
+  }
+  section {
+    padding: 40px 5%;
+  }
+}
+
+/* Link hover animasi underline */
+a::after {
+  content: "";
+  position: absolute;
+  width: 0;
+  height: 2px;
+  display: block;
+  margin-top: 2px;
+  right: 0;
+  background: var(--biru-muda);
+  transition: width .3s ease;
+  -webkit-transition: width .3s ease;
+}
+
+a:hover::after {
+  width: 100%;
+  left: 0;
+  background: var(--biru-muda);
+}
